@@ -1,0 +1,14 @@
+{
+  "name": "project-manager/mock-data",
+  "description": "A script to generate mock data for the project",
+  "type": "project",
+  "license": "GPL v2",
+  "autoload": {
+    "psr-4": {
+      "Carcam\\MockData\\": "src/"
+    }
+  },
+  "require": {
+    "vendor/fakerphp/faker": "^1.19"
+  }
+}
