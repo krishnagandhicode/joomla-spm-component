@@ -3,23 +3,21 @@
     <name>COM_SPM</name>
     <author><![CDATA[Carlos Cámara]]></author>
     <authorEmail>carlos@hepta.es</authorEmail>
-    <authorUrl>extensions.hepta.es</authorUrl>
+    <authorUrl>https://extensions.hepta.es</authorUrl>
     <creationDate>2022-07-21</creationDate>
     <copyright>(C) 2022 Piedpiper Inc.</copyright>
     <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
     <version>0.1.0</version>
     <description><![CDATA[COM_SPM_DESCRIPTION]]></description>
+
     <namespace path="src">Piedpiper\Component\Spm</namespace>
-    <scriptfile>script.php</scriptfile>
-    <files folder="site">
-    </files>
+
     <administration>
         <files folder="admin">
             <folder>services</folder>
             <folder>src</folder>
             <folder>tmpl</folder>
         </files>
-
-        <menu link="option=com_spm" img="class:icon-book">COM_SPM_MENU_BACKEND</menu>
+        <menu link="option=com_spm" img="class:default">COM_SPM_MENU_BACKEND</menu>
     </administration>
 </extension>
